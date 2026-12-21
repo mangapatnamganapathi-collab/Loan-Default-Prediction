@@ -56,6 +56,3 @@ Target Variable:
 - `Loan_Default_Prediction.ipynb` – Project Notebook
 - `README.md` – Project Documentation
 - `requirements.txt` – Required Python Libraries
-
-## Disclaimer
-This is an educational machine learning project. Predictions are not intended for real-world lending decisions.
